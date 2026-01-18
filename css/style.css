@@ -1,0 +1,165 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f3f3f3;
+  color: #333;
+  padding-bottom: 40px;
+}
+
+nav {
+  background: #003366;
+  padding: 12px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav h2 {
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 15px;
+  transition: 0.2s;
+}
+
+nav ul li a:hover {
+  color: #ffdd55;
+}
+
+h2 {
+  text-align: center;
+  margin: 30px 0 20px;
+  color: #003366;
+}
+
+form {
+  width: 350px;
+  margin: 0 auto;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+input, button, textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  font-size: 15px;
+  border-radius: 5px;
+}
+
+input, textarea {
+  border: 1px solid #ccc;
+}
+
+input:focus, textarea:focus {
+  border-color: #003366;
+  outline: none;
+}
+
+button {
+  background: #003366;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #00264d;
+}
+
+.hero {
+  width: 80%;
+  margin: 40px auto;
+  padding: 30px;
+  background: #004a88;
+  color: white;
+  border-radius: 8px;
+}
+
+.hero h1 {
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 17px;
+}
+
+table {
+  width: 80%;
+  margin: 20px auto;
+  border-collapse: collapse;
+  background: white;
+}
+
+th, td {
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+th {
+  background: #003366;
+  color: white;
+}
+
+#historyList {
+  width: 60%;
+  margin: 50px auto;
+  list-style: none;
+}
+
+#historyList li {
+  background: white;
+  padding: 10px;
+  margin-bottom: 8px;
+  border-left: 4px solid #003366;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+}
+
+.contact-info-box {
+  width: 350px;
+  margin: 20px auto;
+  padding: 15px;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.contact-info-box p {
+  margin: 8px 0;
+  font-size: 16px;
+  color: #003366;
+  font-weight: bold;
+}
+
+@media (max-width: 600px) {
+  form {
+    width: 280px;
+  }
+
+  table {
+    width: 95%;
+  }
+
+  .hero {
+    width: 90%;
+  }
+}

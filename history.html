@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>History | SATS</title>
+  <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+
+<h2>Attendance History</h2>
+<ul id="historyList"></ul>
+
+<script>
+  const list = document.getElementById("historyList");
+  const data = JSON.parse(localStorage.getItem("attendance")) || [];
+
+  data.forEach(r => {
+    list.innerHTML += `<li>${r.date} - ${r.classCode} - ${r.status}</li>`;
+  });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact | SATS</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav>
+  <h2>SATS</h2>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="register.html">Register</a></li>
+    <li><a href="checkin.html">Check In</a></li>
+    <li><a href="history.html">History</a></li>
+    <li><a href="calendar.html">Calendar</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<h2>Contact SATS Support</h2>
+
+<div class="contact-info-box">
+  <p>Email: support@sats.edu</p>
+  <p>Phone: +20 100 000 0000</p>
+  <p>Location: New Mansoura University</p>
+</div>
+
+<form id="contactForm">
+  <textarea placeholder="Your Message" required></textarea>
+  <button type="submit">Send</button>
+</form>
+
+<script>
+  document.getElementById("contactForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+    alert("Message received!");
+  });
+</script>
+
+</body>
+</html>
